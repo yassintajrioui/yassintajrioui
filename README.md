@@ -1,29 +1,13 @@
-# Hey, I'm Yassin 👋
+<div align="center">
 
-💻 I'm currently learning software development, cybersecurity and networking.
+# 👋 Hey, I'm Yassin
 
-I enjoy learning by building projects and experimenting with different technologies.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=learning+software+development;cybersecurity+%26+networking;building+projects+%26+learning)](https://git.io/typing-svg)
 
-### 🛠️ Currently learning
+### Curious mind. Builder mindset.
 
-* 🐍 Python
-* 🌐 JavaScript
-* 🐧 Linux
-* 🐳 Docker
-* 🌐 Networking
-* 🔐 Cybersecurity
-* 🤖 AI & Automation
+I'm currently learning software development, cybersecurity and networking.
 
-### 🚀 Projects
+🐍 Python • JavaScript • Linux • Docker
 
-I'm building personal projects to improve my programming and problem-solving skills.
-
-More projects coming soon...
-
-### 📚 Learning
-
-Always learning, building and improving.
-
----
-
-⭐ Thanks for visiting my profile!
+</div>
