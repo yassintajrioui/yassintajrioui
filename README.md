@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Yassin 👋
 
-<!--
-**yassintajrioui/yassintajrioui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I'm currently learning software development, cybersecurity and networking.
 
-Here are some ideas to get you started:
+I enjoy learning by building projects and experimenting with different technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Currently learning
+
+* 🐍 Python
+* 🌐 JavaScript
+* 🐧 Linux
+* 🐳 Docker
+* 🌐 Networking
+* 🔐 Cybersecurity
+* 🤖 AI & Automation
+
+### 🚀 Projects
+
+I'm building personal projects to improve my programming and problem-solving skills.
+
+More projects coming soon...
+
+### 📚 Learning
+
+Always learning, building and improving.
+
+---
+
+⭐ Thanks for visiting my profile!
