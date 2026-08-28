@@ -8,7 +8,7 @@
 
 ### Curious mind. Builder mindset.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=700&color=555555&center=true&vCenter=true&width=700&lines=I'm+currently+learning+Python;I'm+currently+learning+JavaScript;I'm+currently+learning+Linux;I'm+currently+learning+Docker;I'm+currently+learning+Cybersecurity)](https://git.io/typing-svg)
+I'm currently learning software development, cybersecurity and networking.
 
 🐍 Python • JavaScript • Linux • Docker
 
